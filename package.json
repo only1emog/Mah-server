@@ -1,14 +1,10 @@
 {
   "name": "warfare-server",
-  "version": "1.0.0",
-  "description": "WARFARE Multiplayer Server",
+  "version": "5.0.0",
+  "description": "WARFARE multiplayer server (Socket.IO)",
   "main": "server.js",
-  "scripts": {
-    "start": "node server.js"
-  },
-  "engines": {
-    "node": ">=18"
-  },
+  "engines": { "node": ">=18" },
+  "scripts": { "start": "node server.js" },
   "dependencies": {
     "cors": "^2.8.5",
     "express": "^4.18.2",
